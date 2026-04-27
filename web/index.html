@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Hamilton Watch Broadcast</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <h1>Hamilton Watch Broadcast</h1>
+
+      <form id="form" class="row">
+        <input id="msg" placeholder="Message (e.g. 5.22, 0.18, 9.81)" />
+        <button type="submit">Broadcast</button>
+      </form>
+
+      <div class="watch">
+        <div class="dial"></div>
+        <div id="hand" class="hand"></div>
+        <div class="pin"></div>
+      </div>
+
+      <div class="panel">
+        <div>
+          <strong>Message:</strong> 
+          <span id="messageOut"></span>
+        </div>
+        <div>
+          <strong>Signal:</strong> 
+          <span id="signalOut">—</span>
+        </div>
+        <div>
+          <strong>Stream:</strong>
+        </div>
+        <pre id="streamOut" class="stream"></pre>
+      </div>
+    </div>
+
+    <script type="module" src="./frontend.ts"></script>
+  </body>
+</html>
