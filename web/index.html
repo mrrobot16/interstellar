@@ -3,21 +3,31 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Hamilton Watch Broadcast</title>
+    <title>Interstellar Hamilton Watch</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <div class="app">
-      <h1>Hamilton Watch Broadcast</h1>
-
-      <form id="form" class="row">
-        <input id="msg" placeholder="Message (e.g. 5.22, 0.18, 9.81)" />
-        <button type="submit">Broadcast</button>
-      </form>
+      <h1>Interstellar Hamilton Watch</h1>
 
       <div class="watch">
-        <div class="dial"></div>
-        <div id="hand" class="hand"></div>
+        <div class="case" aria-hidden="true">
+          <div class="case__bezel"></div>
+          <div class="case__crystal"></div>
+        </div>
+
+        <div class="dial">
+          <div class="chapter" aria-hidden="true">
+          </div>
+
+          <div class="hourNumerals" id="hourNumerals" aria-hidden="true"></div>
+        </div>
+
+        <div class="hands" aria-hidden="true">
+          <div id="hourHand" class="hand hour"><div class="hand__bar"></div></div>
+          <div id="minuteHand" class="hand minute"><div class="hand__bar"></div></div>
+          <div id="secondHand" class="hand second"><div class="hand__bar"></div></div>
+        </div>
         <div class="pin"></div>
       </div>
 
