@@ -5,6 +5,7 @@ const isProd =
   process.env.NODE_ENV === "production" || process.env.BUN_ENV === "production";
 
 Bun.serve({
+  hostname: "0.0.0.0",
   port: Number(process.env.PORT ?? 3000),
   routes: {
     "/": index,

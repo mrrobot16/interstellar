@@ -78,7 +78,6 @@ function tickFor(signal: Signal) {
 }
 
 async function encodeViaApi(message: string): Promise<EncodeResult> {
-  console.log("Encoding message:", message);
   const res = await fetch(`/api/encode?msg=${encodeURIComponent(message)}`);
   if (!res.ok) throw new Error(await res.text());
   return (await res.json()) as EncodeResult;
